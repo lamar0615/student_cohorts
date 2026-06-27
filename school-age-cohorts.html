@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Child and Adolescent Brain Health Cohort | National Brain Health Platform</title>
+  <meta name="description" content="Public-facing overview of a child and adolescent brain health cohort under the National Brain Health Platform, integrating family structure, school experience, bullying, sleep, pain, mental health, longitudinal expansion, and multimodal phenotyping.">
+  <style>
+    :root { --ink:#172033; --muted:#667085; --line:#e7eaf0; --bg:#f6f8fb; --card:#fff; --blue:#2957d6; --teal:#0f766e; --orange:#d97706; --purple:#6d28d9; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+    a { color:inherit; }
+    .site-header { position:sticky; top:0; z-index:2; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:18px 5vw; background:rgba(255,255,255,.94); border-bottom:1px solid var(--line); backdrop-filter: blur(10px); }
+    .brand { font-weight:800; text-decoration:none; letter-spacing:.01em; }
+    nav { display:flex; flex-wrap:wrap; gap:14px; font-size:14px; color:var(--muted); }
+    nav a { text-decoration:none; }
+    .hero { padding:72px 5vw 48px; display:grid; grid-template-columns:1.2fr .8fr; gap:28px; align-items:end; }
+    .eyebrow { margin:0 0 10px; color:var(--blue); font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+    h1 { margin:0; max-width:980px; font-size:clamp(40px,6vw,78px); line-height:.98; letter-spacing:0; }
+    h2 { margin:0; font-size:30px; line-height:1.1; }
+    h3 { margin:0 0 14px; font-size:16px; }
+    .lead { max-width:820px; color:var(--muted); font-size:19px; margin:22px 0 0; }
+    .note-panel { background:var(--ink); color:#fff; border-radius:14px; padding:24px; }
+    .note-panel p { margin:0; color:#d6dbe6; }
+    .section { padding:36px 5vw; }
+    .section-heading { max-width:920px; margin-bottom:24px; }
+    .section-heading > p:not(.eyebrow) { color:var(--muted); }
+    .metrics { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .metric, .cohort-card, .callout, .viz-grid article { background:var(--card); border:1px solid var(--line); border-radius:14px; box-shadow:0 12px 30px rgba(22,31,51,.04); }
+    .metric { padding:22px; }
+    .metric strong { display:block; font-size:34px; line-height:1; }
+    .metric span { display:block; margin-top:10px; font-weight:800; }
+    .metric p { margin:8px 0 0; color:var(--muted); font-size:14px; }
+    .cohort-card { padding:30px; margin-bottom:26px; }
+    .cohort-head { display:grid; grid-template-columns:1fr auto; gap:28px; align-items:start; margin-bottom:24px; }
+    .cohort-head p { color:var(--muted); max-width:780px; }
+    .rates { display:grid; grid-template-columns:repeat(2,minmax(145px,1fr)); gap:10px; min-width:320px; }
+    .rates div { background:#f8fafc; border:1px solid var(--line); border-radius:12px; padding:16px; }
+    .rates strong { display:block; color:var(--blue); font-size:25px; line-height:1; }
+    .rates span { display:block; margin-top:8px; color:var(--muted); font-size:12px; }
+    .viz-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .viz-grid.small { margin-top:16px; }
+    .viz-grid article { padding:18px; min-width:0; }
+    .bar-row { display:grid; grid-template-columns:minmax(140px,1.2fr) minmax(110px,2fr) 72px 58px; gap:10px; align-items:center; padding:7px 0; border-top:1px solid #f0f2f6; font-size:14px; }
+    .bar-row:first-of-type { border-top:0; }
+    .bar-row span { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .bar { height:10px; background:#eef2ff; border-radius:20px; overflow:hidden; }
+    .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--blue),#6ea8fe); border-radius:20px; }
+    .bar-row b { text-align:right; font-variant-numeric:tabular-nums; }
+    .bar-row em { text-align:right; color:var(--muted); font-style:normal; font-size:12px; }
+    .details { margin-top:16px; border:1px solid var(--line); border-radius:12px; padding:15px 18px; background:#fbfcff; }
+    .details summary { cursor:pointer; font-weight:800; }
+    .flow { display:grid; grid-template-columns:1fr 34px 1fr 34px 1fr 34px 1fr; align-items:stretch; gap:10px; }
+    .flow article { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; }
+    .flow strong { color:var(--blue); font-size:13px; text-transform:uppercase; letter-spacing:.08em; }
+    .flow p { color:var(--muted); margin:8px 0 0; font-size:14px; }
+    .flow i { align-self:center; height:2px; background:linear-gradient(90deg,var(--blue),transparent); position:relative; }
+    .flow i::after { content:""; position:absolute; right:-2px; top:-4px; border-left:8px solid var(--blue); border-top:5px solid transparent; border-bottom:5px solid transparent; }
+    .wave-list { display:grid; gap:14px; }
+    .wave-card { background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+    .wave-card summary { cursor:pointer; display:grid; grid-template-columns:150px minmax(0,1fr) auto; gap:16px; align-items:center; padding:18px 20px; list-style:none; }
+    .wave-card summary::-webkit-details-marker { display:none; }
+    .wave-card summary span { color:var(--blue); font-weight:900; }
+    .wave-card summary b { color:var(--blue); font-size:13px; }
+    .wave-body { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); border-top:1px solid var(--line); background:#fbfcff; }
+    .wave-body div { padding:18px 20px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .wave-body div:nth-child(even) { border-right:0; }
+    .wave-body p { margin:6px 0 0; color:var(--muted); }
+    .domain-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .domain-grid article { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; }
+    .domain-grid h3 { margin-bottom:8px; }
+    .domain-grid p { color:var(--muted); margin:0; font-size:14px; }
+    .big-rate { min-height:120px; display:flex; flex-direction:column; justify-content:center; gap:8px; }
+    .big-rate strong { font-size:46px; line-height:1; color:var(--blue); }
+    .big-rate span { color:var(--muted); font-size:14px; }
+    .matrix { display:grid; grid-template-columns:1.2fr repeat(3,1fr); border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#fff; }
+    .matrix div { padding:13px 14px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); font-size:14px; }
+    .matrix div:nth-child(4n) { border-right:0; }
+    .matrix .head { background:#f8fafc; color:var(--muted); font-weight:800; text-transform:uppercase; font-size:12px; letter-spacing:.05em; }
+    .matrix .domain { font-weight:800; }
+    .matrix .yes { color:var(--teal); font-weight:900; }
+    .matrix .planned { color:var(--orange); font-weight:900; }
+    .tables { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-top:16px; }
+    table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; font-size:14px; }
+    caption { text-align:left; padding:12px 14px; font-weight:800; background:#f8fafc; }
+    th, td { padding:10px 12px; border-top:1px solid var(--line); text-align:left; }
+    th { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.05em; }
+    .callout { padding:24px; }
+    .callout p { margin:8px 0 0; color:var(--muted); }
+    .muted { color:var(--muted); }
+    footer { padding:30px 5vw 46px; color:var(--muted); font-size:14px; }
+    @media (max-width: 980px) {
+      .hero, .cohort-head { grid-template-columns:1fr; }
+      .rates { min-width:0; }
+      .wave-card summary, .wave-body { grid-template-columns:1fr; }
+      .wave-body div { border-right:0; }
+      .metrics, .viz-grid, .tables, .flow, .domain-grid, .matrix { grid-template-columns:1fr; }
+      .flow i { display:none; }
+      .bar-row { grid-template-columns:1fr; gap:5px; }
+      .bar-row b, .bar-row em { text-align:left; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav aria-label="Main navigation">
+      <a href="index.html">College cohort</a>
+      <a href="school-age-cohorts.html">Child and adolescent cohort</a>
+      <a href="data-catalogue.html">Data catalogue</a>
+      <a href="deep-phenotyping.html">Deep phenotyping</a>
+      <a href="index.html#collaborate">Collaboration</a>
+      <a href="https://brainhealth.ac.cn/">Brain Health Platform</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">National Brain Health Platform</p>
+        <h1>Child and Adolescent Brain Health Cohort.</h1>
+        <p class="lead">A cohort resource for school-aged children and adolescents under the <a href="https://brainhealth.ac.cn/">National Brain Health Platform</a>, spanning primary and secondary education. The programme integrates family and socioeconomic circumstances, school and peer experiences, bullying, digital behavior and AI use, sleep, pain, mental health, and planned multimodal deep phenotyping.</p>
+      </div>
+      <aside class="note-panel">
+        <p><strong>Interim public summary.</strong> Data collection and quality control are ongoing, so counts and distributions may change. School names and precise collection sites are not displayed. Questionnaire-based health indicators are screening measures rather than clinical diagnoses.</p>
+      </aside>
+    </section>
+
+    <section class="section" id="platform">
+      <div class="metrics"><article class='metric'><strong>41,142</strong><span>2024 cross-sectional survey</span><p>School-aged children and adolescents included in the earlier survey collection.</p></article>
+<article class='metric'><strong>10,912</strong><span>Current data collection</span><p>Primary and secondary school records currently available for this interim summary.</p></article>
+<article class='metric'><strong>52,054</strong><span>Survey records summarized</span><p>Combined record count across the two collection periods; participant overlap has not yet been validated.</p></article>
+<article class='metric'><strong>Planned</strong><span>Deep phenotyping subsets</span><p>EEG, fNIRS, speech/facial expression features, blood samples, and related biological measures are planned within ongoing or upcoming waves.</p></article></div>
+    </section>
+
+    <section class="section">
+      
+      <div class="wave-list">
+        <details class="wave-card" open>
+          <summary><span>2024</span><strong>Cross-sectional school survey</strong><b>Open</b></summary>
+          <div class="wave-body">
+            <div><strong>Participants</strong><p>Primary and secondary school students.</p></div>
+            <div><strong>Current sample</strong><p>41,142 survey records in this collection period.</p></div>
+            <div><strong>Questionnaire content</strong><p>Demographics, household composition, socioeconomic circumstances, school context, lifestyle, sleep, mental health, pain, and developmental measures.</p></div>
+            <div><strong>Linkage status</strong><p>Potential linkage fields exist, but no public longitudinal interval or matched sample is asserted until validation is complete.</p></div>
+            <div><strong>Deep phenotyping</strong><p>No deep-phenotyping programme is reported for this collection period.</p></div>
+          </div>
+        </details>
+        <details class="wave-card">
+          <summary><span>Current collection</span><strong>Expanded child and adolescent assessment</strong><b>Open</b></summary>
+          <div class="wave-body">
+            <div><strong>Participants</strong><p>Primary and secondary school students in the current cleaned datasets.</p></div>
+            <div><strong>Current sample</strong><p>10,912 survey records in this interim public summary.</p></div>
+            <div><strong>Questionnaire content</strong><p>Expanded family, school, bullying, sleep, pain, mental health, digital behaviour, and detailed AI-use modules.</p></div>
+            <div><strong>Linkage status</strong><p>Data sources remain separately identified from the 2024 survey; linkage will be reported only after identifier, consent, and interval validation.</p></div>
+            <div><strong>Deep phenotyping</strong><p>EEG, fNIRS, speech, facial-expression, and blood-sample modules are being prepared for selected participants.</p></div>
+          </div>
+        </details>
+        <details class="wave-card">
+          <summary><span>Next milestone</span><strong>Programme and fieldwork expansion</strong><b>Open</b></summary>
+          <div class="wave-body">
+            <div><strong>Participants</strong><p>Additional school-aged children and adolescents.</p></div>
+            <div><strong>Expected sample</strong><p>Approximately 20,000 additional participants as fieldwork continues.</p></div>
+            <div><strong>Questionnaire content</strong><p>The core framework will be retained, with age-appropriate refinements and modules addressing emerging social issues.</p></div>
+            <div><strong>Linkage status</strong><p>Future follow-up and linkage schedules will be published after study procedures are finalized.</p></div>
+            <div><strong>Deep phenotyping</strong><p>Planned selected-subsample modules include EEG, fNIRS, speech and facial-expression features, blood samples, and related biological measures.</p></div>
+          </div>
+        </details>
+      </div>
+    
+    </section>
+
+    <section class="section">
+      <div class="matrix" aria-label="Measurement domains across cohort waves">
+        <div class="head">Domain</div><div class="head">2024 survey</div><div class="head">Current collection</div><div class="head">Planned expansion</div>
+        <div class="domain">Family structure</div><div class="yes">Measured</div><div class="yes">Measured</div><div class="yes">Expected</div>
+        <div class="domain">School and peer context</div><div class="yes">Measured</div><div class="yes">Measured</div><div class="yes">Expected</div>
+        <div class="domain">Bullying and victimization</div><div class="yes">Measured</div><div class="yes">Measured</div><div class="yes">Expected</div>
+        <div class="domain">Sleep and daily rhythm</div><div class="yes">Measured</div><div class="yes">Measured</div><div class="planned">Expected, with actigraphy or PSG subsets</div>
+        <div class="domain">Pain and somatic symptoms</div><div class="yes">Measured</div><div class="yes">Measured</div><div class="yes">Expected</div>
+        <div class="domain">Depression and anxiety</div><div class="yes">Measured</div><div class="yes">Measured</div><div class="planned">Expected, with clinical interview subsets</div>
+        <div class="domain">Digital behavior</div><div class="yes">Measured</div><div class="yes">Measured</div><div class="yes">Expected</div>
+        <div class="domain">Deep phenotyping modules</div><div>Not collected</div><div class="planned">Planned subset</div><div class="planned">Planned subset: EEG, fNIRS, blood, speech and facial expression features</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="domain-grid">
+        <article><h3>Family structure and socioeconomic context</h3><p>Parent co-residence, living with grandparents or other relatives, sibling status, parental education, parental occupation, marital status, parenting style, perceived family life, and household socioeconomic circumstances.</p></article>
+        <article><h3>School and peer context</h3><p>School stage, grade, class, boarding status, transfer history, self-reported academic performance, close friends, school adaptation, and bullying victimization/perpetration experiences.</p></article>
+        <article><h3>Brain health and behavior</h3><p>Depressive and anxiety symptoms, sleep timing and quality, recurrent pain and somatic symptoms, resilience, digital media use, internet-related behavior, physical activity, outdoor time, smoking, and alcohol exposure.</p></article>
+        <article><h3>Questionnaire catalogues</h3><p>Questionnaire-derived fields can be browsed by measurement domain and source instrument. <a href="questionnaires.html">Open the child and adolescent questionnaire catalogue</a> or <a href="college-questionnaires.html">view the college student questionnaire catalogue</a>.</p></article>
+        <article><h3>Programme expansion</h3><p>Approximately 20,000 additional child and adolescent participants are expected after the next fieldwork milestone, strengthening analyses across developmental periods.</p></article>
+        <article><h3>Planned multimodal phenotyping</h3><p>Future data collection is expected to include EEG, fNIRS, speech and facial expression features, blood samples, and related biological measures.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Participant profile</p>
+        <h2>Primary and secondary school students across two collection periods.</h2>
+        <p>The programme currently contains 52,054 survey records: 41,142 from the 2024 cross-sectional survey and 10,912 from the current collection. Because participant overlap has not yet been validated, this is a record count rather than a unique-participant count.</p>
+      </div>
+      
+      <section class="cohort-card" id="survey-2024">
+        <div class="cohort-head">
+          <div>
+            <p class="eyebrow">2024 collection</p>
+            <h2>Cross-sectional school survey</h2>
+            <p>This collection contributes 41,142 survey records from primary and secondary school students. Results are summarized for the collection as a whole, without imposing educational-stage categories that have not yet completed cross-field validation.</p>
+          </div>
+          <div class="rates"><div><strong>41,142</strong><span>Survey records</span></div></div>
+        </div>
+        <div class="viz-grid">
+          <article><h3>Sex</h3><div class='bar-row'><span>Boy</span><div class='bar'><i style='width:55.7%'></i></div><b>22,926</b><em>55.7%</em></div>
+<div class='bar-row'><span>Girl</span><div class='bar'><i style='width:44.3%'></i></div><b>18,216</b><em>44.3%</em></div></article>
+          <article><h3>Residential setting</h3><div class='bar-row'><span>Township</span><div class='bar'><i style='width:44.4%'></i></div><b>18,264</b><em>44.4%</em></div>
+<div class='bar-row'><span>Rural</span><div class='bar'><i style='width:30.5%'></i></div><b>12,555</b><em>30.5%</em></div>
+<div class='bar-row'><span>Urban / city</span><div class='bar'><i style='width:25.1%'></i></div><b>10,323</b><em>25.1%</em></div></article>
+          <article><h3>Household composition</h3><div class='bar-row'><span>Maternal co-residence only</span><div class='bar'><i style='width:33.8%'></i></div><b>13,911</b><em>33.8%</em></div>
+<div class='bar-row'><span>Two-parent co-residence</span><div class='bar'><i style='width:25.5%'></i></div><b>10,471</b><em>25.5%</em></div>
+<div class='bar-row'><span>Grandparent or relative co-residence</span><div class='bar'><i style='width:18.2%'></i></div><b>7,506</b><em>18.2%</em></div>
+<div class='bar-row'><span>Two-parent plus grandparent co-residence</span><div class='bar'><i style='width:15.0%'></i></div><b>6,156</b><em>15.0%</em></div>
+<div class='bar-row'><span>Paternal co-residence only</span><div class='bar'><i style='width:6.2%'></i></div><b>2,536</b><em>6.2%</em></div>
+<div class='bar-row'><span>Other arrangement</span><div class='bar'><i style='width:1.4%'></i></div><b>562</b><em>1.4%</em></div></article>
+          <article><h3>Boarding status</h3><div class='bar-row'><span>Yes</span><div class='bar'><i style='width:66.2%'></i></div><b>27,241</b><em>66.2%</em></div>
+<div class='bar-row'><span>No</span><div class='bar'><i style='width:33.8%'></i></div><b>13,901</b><em>33.8%</em></div></article>
+          <article><h3>Self-reported academic performance</h3><div class='bar-row'><span>Average</span><div class='bar'><i style='width:42.5%'></i></div><b>17,467</b><em>42.5%</em></div>
+<div class='bar-row'><span>Good</span><div class='bar'><i style='width:27.4%'></i></div><b>11,286</b><em>27.4%</em></div>
+<div class='bar-row'><span>Below average</span><div class='bar'><i style='width:16.8%'></i></div><b>6,924</b><em>16.8%</em></div>
+<div class='bar-row'><span>Excellent</span><div class='bar'><i style='width:8.3%'></i></div><b>3,400</b><em>8.3%</em></div>
+<div class='bar-row'><span>Unknown</span><div class='bar'><i style='width:5.0%'></i></div><b>2,065</b><em>5.0%</em></div></article>
+          <article><h3>Sibling composition</h3><div class='bar-row'><span>One sibling</span><div class='bar'><i style='width:62.2%'></i></div><b>25,596</b><em>62.2%</em></div>
+<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:27.1%'></i></div><b>11,143</b><em>27.1%</em></div>
+<div class='bar-row'><span>Two to five siblings</span><div class='bar'><i style='width:10.6%'></i></div><b>4,347</b><em>10.6%</em></div>
+<div class='bar-row'><span>More than five siblings</span><div class='bar'><i style='width:0.1%'></i></div><b>56</b><em>0.1%</em></div></article>
+        </div>
+        <details class="details">
+          <summary>Family socioeconomic measures</summary>
+          <div class="viz-grid small">
+            <article><h3>Paternal educational attainment</h3><div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:53.3%'></i></div><b>21,940</b><em>53.3%</em></div>
+<div class='bar-row'><span>High school / vocational</span><div class='bar'><i style='width:25.0%'></i></div><b>10,299</b><em>25.0%</em></div>
+<div class='bar-row'><span>Primary school or below</span><div class='bar'><i style='width:12.4%'></i></div><b>5,092</b><em>12.4%</em></div>
+<div class='bar-row'><span>Junior college</span><div class='bar'><i style='width:4.6%'></i></div><b>1,892</b><em>4.6%</em></div>
+<div class='bar-row'><span>Bachelor&#x27;s degree</span><div class='bar'><i style='width:4.2%'></i></div><b>1,711</b><em>4.2%</em></div>
+<div class='bar-row'><span>Graduate degree or above</span><div class='bar'><i style='width:0.5%'></i></div><b>208</b><em>0.5%</em></div></article>
+            <article><h3>Maternal educational attainment</h3><div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:50.6%'></i></div><b>20,825</b><em>50.6%</em></div>
+<div class='bar-row'><span>Primary school or below</span><div class='bar'><i style='width:22.7%'></i></div><b>9,340</b><em>22.7%</em></div>
+<div class='bar-row'><span>High school / vocational</span><div class='bar'><i style='width:19.6%'></i></div><b>8,071</b><em>19.6%</em></div>
+<div class='bar-row'><span>Junior college</span><div class='bar'><i style='width:3.6%'></i></div><b>1,473</b><em>3.6%</em></div>
+<div class='bar-row'><span>Bachelor&#x27;s degree</span><div class='bar'><i style='width:3.0%'></i></div><b>1,244</b><em>3.0%</em></div>
+<div class='bar-row'><span>Graduate degree or above</span><div class='bar'><i style='width:0.5%'></i></div><b>189</b><em>0.5%</em></div></article>
+          </div>
+        </details>
+      </section>
+
+      <section class="cohort-card" id="current-collection">
+        <div class="cohort-head">
+          <div>
+            <p class="eyebrow">Current collection</p>
+            <h2>Expanded primary and secondary school assessment</h2>
+            <p>The current cleaned datasets contribute 10,912 survey records. The overview combines the two age-appropriate questionnaire sources for a programme-level description while retaining source identifiers in the research data.</p>
+          </div>
+          <div class="rates"><div><strong>10,912</strong><span>Survey records</span></div></div>
+        </div>
+        <div class="viz-grid">
+          <article><h3>Sex</h3><div class='bar-row'><span>Boy</span><div class='bar'><i style='width:46.5%'></i></div><b>5,070</b><em>46.5%</em></div>
+<div class='bar-row'><span>Girl</span><div class='bar'><i style='width:41.4%'></i></div><b>4,514</b><em>41.4%</em></div>
+<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:12.2%'></i></div><b>1,328</b><em>12.2%</em></div></article>
+          <article><h3>Residential setting</h3><div class='bar-row'><span>Urban / city</span><div class='bar'><i style='width:56.8%'></i></div><b>6,197</b><em>56.8%</em></div>
+<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:19.5%'></i></div><b>2,132</b><em>19.5%</em></div>
+<div class='bar-row'><span>Town / county township</span><div class='bar'><i style='width:15.3%'></i></div><b>1,665</b><em>15.3%</em></div>
+<div class='bar-row'><span>Rural</span><div class='bar'><i style='width:8.4%'></i></div><b>918</b><em>8.4%</em></div></article>
+          <article><h3>Household composition</h3><div class='bar-row'><span>Two-parent co-residence</span><div class='bar'><i style='width:32.9%'></i></div><b>3,594</b><em>32.9%</em></div>
+<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:17.7%'></i></div><b>1,930</b><em>17.7%</em></div>
+<div class='bar-row'><span>Maternal co-residence only</span><div class='bar'><i style='width:16.7%'></i></div><b>1,820</b><em>16.7%</em></div>
+<div class='bar-row'><span>Two-parent plus grandparent co-residence</span><div class='bar'><i style='width:16.0%'></i></div><b>1,741</b><em>16.0%</em></div>
+<div class='bar-row'><span>Grandparent or relative co-residence</span><div class='bar'><i style='width:9.3%'></i></div><b>1,018</b><em>9.3%</em></div>
+<div class='bar-row'><span>Paternal co-residence only</span><div class='bar'><i style='width:6.9%'></i></div><b>749</b><em>6.9%</em></div>
+<div class='bar-row'><span>Other arrangement</span><div class='bar'><i style='width:0.5%'></i></div><b>60</b><em>0.5%</em></div></article>
+          <article><h3>Boarding status</h3><div class='bar-row'><span>No</span><div class='bar'><i style='width:56.5%'></i></div><b>6,164</b><em>56.5%</em></div>
+<div class='bar-row'><span>Yes</span><div class='bar'><i style='width:21.8%'></i></div><b>2,381</b><em>21.8%</em></div>
+<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:21.7%'></i></div><b>2,367</b><em>21.7%</em></div></article>
+          <article><h3>Bullying exposure</h3><div class='bar-row'><span>No bullying reported</span><div class='bar'><i style='width:83.3%'></i></div><b>9,088</b><em>83.3%</em></div>
+<div class='bar-row'><span>Once or twice</span><div class='bar'><i style='width:11.7%'></i></div><b>1,276</b><em>11.7%</em></div>
+<div class='bar-row'><span>Weekly or more</span><div class='bar'><i style='width:2.7%'></i></div><b>296</b><em>2.7%</em></div>
+<div class='bar-row'><span>Monthly</span><div class='bar'><i style='width:2.2%'></i></div><b>237</b><em>2.2%</em></div>
+<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:0.1%'></i></div><b>15</b><em>0.1%</em></div></article>
+          <article><h3>Self-reported academic performance</h3><div class='bar-row'><span>Average</span><div class='bar'><i style='width:26.7%'></i></div><b>2,915</b><em>26.7%</em></div>
+<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:21.4%'></i></div><b>2,335</b><em>21.4%</em></div>
+<div class='bar-row'><span>Below average</span><div class='bar'><i style='width:21.3%'></i></div><b>2,324</b><em>21.3%</em></div>
+<div class='bar-row'><span>Good</span><div class='bar'><i style='width:15.6%'></i></div><b>1,706</b><em>15.6%</em></div>
+<div class='bar-row'><span>Excellent</span><div class='bar'><i style='width:9.9%'></i></div><b>1,081</b><em>9.9%</em></div>
+<div class='bar-row'><span>Unknown</span><div class='bar'><i style='width:5.0%'></i></div><b>551</b><em>5.0%</em></div></article>
+        </div>
+        <details class="details">
+          <summary>Family and socioeconomic measures</summary>
+          <div class="viz-grid small">
+            <article><h3>Paternal educational attainment</h3><div class='bar-row'><span>Missing</span><div class='bar'><i style='width:22.1%'></i></div><b>2,415</b><em>22.1%</em></div>
+<div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:21.7%'></i></div><b>2,364</b><em>21.7%</em></div>
+<div class='bar-row'><span>Bachelor&#x27;s degree</span><div class='bar'><i style='width:18.4%'></i></div><b>2,013</b><em>18.4%</em></div>
+<div class='bar-row'><span>High school / vocational</span><div class='bar'><i style='width:17.2%'></i></div><b>1,875</b><em>17.2%</em></div>
+<div class='bar-row'><span>Junior college</span><div class='bar'><i style='width:8.1%'></i></div><b>879</b><em>8.1%</em></div>
+<div class='bar-row'><span>Graduate degree or above</span><div class='bar'><i style='width:7.6%'></i></div><b>827</b><em>7.6%</em></div>
+<div class='bar-row'><span>Primary school or below</span><div class='bar'><i style='width:4.9%'></i></div><b>539</b><em>4.9%</em></div></article>
+            <article><h3>Maternal educational attainment</h3><div class='bar-row'><span>Missing</span><div class='bar'><i style='width:22.2%'></i></div><b>2,420</b><em>22.2%</em></div>
+<div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:22.0%'></i></div><b>2,398</b><em>22.0%</em></div>
+<div class='bar-row'><span>Bachelor&#x27;s degree</span><div class='bar'><i style='width:17.5%'></i></div><b>1,912</b><em>17.5%</em></div>
+<div class='bar-row'><span>High school / vocational</span><div class='bar'><i style='width:16.3%'></i></div><b>1,774</b><em>16.3%</em></div>
+<div class='bar-row'><span>Junior college</span><div class='bar'><i style='width:8.0%'></i></div><b>869</b><em>8.0%</em></div>
+<div class='bar-row'><span>Primary school or below</span><div class='bar'><i style='width:7.5%'></i></div><b>815</b><em>7.5%</em></div>
+<div class='bar-row'><span>Graduate degree or above</span><div class='bar'><i style='width:6.6%'></i></div><b>724</b><em>6.6%</em></div></article>
+            <article><h3>Sibling composition</h3><div class='bar-row'><span>One sibling</span><div class='bar'><i style='width:40.3%'></i></div><b>4,395</b><em>40.3%</em></div>
+<div class='bar-row'><span>Only child</span><div class='bar'><i style='width:29.8%'></i></div><b>3,255</b><em>29.8%</em></div>
+<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:18.2%'></i></div><b>1,984</b><em>18.2%</em></div>
+<div class='bar-row'><span>Two to five siblings</span><div class='bar'><i style='width:8.4%'></i></div><b>921</b><em>8.4%</em></div>
+<div class='bar-row'><span>Has siblings</span><div class='bar'><i style='width:3.3%'></i></div><b>357</b><em>3.3%</em></div></article>
+            <article><h3>Per-capita household income category</h3><div class='bar-row'><span>Missing</span><div class='bar'><i style='width:28.8%'></i></div><b>3,144</b><em>28.8%</em></div>
+<div class='bar-row'><span>8,000-16,000 RMB/year</span><div class='bar'><i style='width:16.5%'></i></div><b>1,805</b><em>16.5%</em></div>
+<div class='bar-row'><span>16,000-26,000 RMB/year</span><div class='bar'><i style='width:13.3%'></i></div><b>1,446</b><em>13.3%</em></div>
+<div class='bar-row'><span>26,000-41,000 RMB/year</span><div class='bar'><i style='width:10.6%'></i></div><b>1,161</b><em>10.6%</em></div>
+<div class='bar-row'><span>≤8,000 RMB/year</span><div class='bar'><i style='width:10.5%'></i></div><b>1,145</b><em>10.5%</em></div>
+<div class='bar-row'><span>41,000-80,000 RMB/year</span><div class='bar'><i style='width:10.4%'></i></div><b>1,137</b><em>10.4%</em></div>
+<div class='bar-row'><span>&gt;80,000 RMB/year</span><div class='bar'><i style='width:9.8%'></i></div><b>1,074</b><em>9.8%</em></div></article>
+          </div>
+        </details>
+      </section>
+    
+    </section>
+  </main>
+
+  <footer>
+    <p>Interim public snapshot generated from cleaned study files. Data collection and quality control are ongoing, so counts and distributions may change in later releases.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Child and Adolescent Cohort Data Catalogue | National Brain Health Platform</title>
+  <meta name="description" content="An English-language catalogue of standardized instruments and thematic modules used across primary, middle, and high school surveys. Chinese source wording has been translated into scientific English at the instrument and construct level; the public page emphasizes interpretable modules rather than displaying hundreds of raw questionnaire columns.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    .catalogue-hero { min-height:540px; }
+    .catalogue-hero .hero-panel .metric { font-size:28px; }
+    .catalogue-nav { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    .wave-list, .instrument-list { display:grid; gap:14px; }
+    .wave-card, .instrument-card { border:1px solid var(--line); border-radius:10px; background:var(--white); overflow:hidden; }
+    .wave-card summary, .instrument-card summary { cursor:pointer; display:grid; align-items:center; gap:16px; padding:18px 20px; list-style:none; color:var(--navy); }
+    .wave-card summary { grid-template-columns:130px minmax(0,1fr) auto; }
+    .instrument-card summary { grid-template-columns:minmax(0,1fr) auto; }
+    .wave-card summary::-webkit-details-marker, .instrument-card summary::-webkit-details-marker { display:none; }
+    .wave-card summary span { color:var(--blue); font-weight:850; }
+    .wave-card summary b, .instrument-card summary b { color:var(--blue); font-size:13px; }
+    .instrument-card summary span { font-weight:850; }
+    .instrument-card summary small { display:block; color:var(--muted); font-size:11px; text-transform:uppercase; letter-spacing:.08em; margin-bottom:5px; }
+    .wave-body, .instrument-body { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); border-top:1px solid var(--line); background:var(--soft); }
+    .wave-body div, .instrument-body div { padding:18px 20px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .wave-body div:nth-child(even), .instrument-body div:nth-child(even) { border-right:0; }
+    .wave-body p, .instrument-body p { margin:6px 0 0; color:var(--muted); }
+    .catalog-domain { padding:52px 0; border-top:1px solid var(--line); }
+    .domain-heading { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:18px; align-items:end; margin-bottom:24px; }
+    .domain-heading .eyebrow { grid-column:1/-1; margin-bottom:-8px; }
+    .domain-heading h2 { margin:0; font-size:34px; }
+    .domain-heading > span { color:var(--muted); font-size:14px; }
+    .catalogue-shell { max-width:1180px; margin:0 auto; }
+    .scope-note { background:#eef5f9; border-left:4px solid var(--blue); padding:18px 20px; color:var(--muted); }
+    @media (max-width:980px) {
+      .wave-card summary, .domain-heading { grid-template-columns:1fr; }
+      .wave-body, .instrument-body { grid-template-columns:1fr; }
+      .wave-body div, .instrument-body div { border-right:0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+<nav aria-label="Main navigation">
+  <a href="index.html">College cohort</a>
+  <a href="school-age-cohorts.html">Child and adolescent cohort</a>
+  <a href="data-catalogue.html">Data catalogue</a>
+  <a href="deep-phenotyping.html">Deep phenotyping</a>
+  <a href="index.html#collaborate">Collaboration</a>
+  <a href="https://brainhealth.ac.cn/">Brain Health Platform</a>
+</nav>
+</header>
+  <main>
+    <section class="hero catalogue-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">National Brain Health Platform</p>
+        <h1>Child and Adolescent Cohort Data Catalogue.</h1>
+        <p class="lead">An English-language catalogue of standardized instruments and thematic modules used across primary, middle, and high school surveys. Chinese source wording has been translated into scientific English at the instrument and construct level; the public page emphasizes interpretable modules rather than displaying hundreds of raw questionnaire columns.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#timeline">Explore assessment timeline</a>
+          <a class="button secondary" href="college-questionnaires.html">College student catalogue</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Catalogue structure">
+        <div><span class="metric">Wave</span><span class="label">Who was assessed, sample scale, linkage status, and deep-phenotyping availability.</span></div>
+        <div><span class="metric">Domain</span><span class="label">Mental health, family context, education, sleep, pain, lifestyle, digital behaviour, and other scientific constructs.</span></div>
+        <div><span class="metric">Instrument</span><span class="label">Purpose, population, item count, response format, scoring, availability, and related variables.</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="timeline">
+      <div class="catalogue-shell">
+        <div class="section-heading">
+          <p class="eyebrow">Assessment timeline</p>
+          <h2>Open each collection period to understand what the data represent.</h2>
+          <p>Collection periods are kept distinct whenever sampling, questionnaire content, linkage certainty, or deep-phenotyping availability differs.</p>
+        </div>
+        <div class="wave-list">
+    <details class="wave-card">
+      <summary><span>2024</span><strong>Cross-sectional school survey</strong><b>Open</b></summary>
+      <div class="wave-body">
+        <div><strong>Participants</strong><p>Primary, middle, and high school students.</p></div>
+        <div><strong>Current sample</strong><p>41,142 participants, presented by educational stage.</p></div>
+        <div><strong>Questionnaire content</strong><p>Demographics, household composition, socioeconomic circumstances, school context, lifestyle, sleep, mental health, pain, and related developmental measures.</p></div>
+        <div><strong>Linkage status</strong><p>Potential linkage fields exist, but no public longitudinal interval or matched sample is asserted until dedicated validation is complete.</p></div>
+        <div><strong>Deep phenotyping</strong><p>No deep-phenotyping programme is reported for this collection period.</p></div>
+      </div>
+    </details>
+    
+    <details class="wave-card">
+      <summary><span>Current collection</span><strong>Expanded child and adolescent assessment</strong><b>Open</b></summary>
+      <div class="wave-body">
+        <div><strong>Participants</strong><p>Primary and middle school students in the current cleaned datasets, with adolescent modules extending into older age groups.</p></div>
+        <div><strong>Current sample</strong><p>10,912 participants in the current interim summary.</p></div>
+        <div><strong>Questionnaire content</strong><p>Expanded family, school, bullying, sleep, pain, mental health, digital behaviour, and detailed AI-use modules.</p></div>
+        <div><strong>Linkage status</strong><p>Data sources remain separately identified from the 2024 survey; linkage will be reported only after identifier, consent, and interval validation.</p></div>
+        <div><strong>Deep phenotyping</strong><p>Deep-phenotyping components are being prepared for selected participants.</p></div>
+      </div>
+    </details>
+    
+    <details class="wave-card">
+      <summary><span>Next fieldwork milestone</span><strong>Programme expansion</strong><b>Open</b></summary>
+      <div class="wave-body">
+        <div><strong>Participants</strong><p>Additional children and adolescents across educational stages.</p></div>
+        <div><strong>Current sample</strong><p>Approximately 20,000 additional participants are expected as fieldwork continues.</p></div>
+        <div><strong>Questionnaire content</strong><p>The core questionnaire framework will be retained, with refinements based on developmental stage and emerging social issues.</p></div>
+        <div><strong>Linkage status</strong><p>Future follow-up and linkage schedules will be published after study procedures are finalized.</p></div>
+        <div><strong>Deep phenotyping</strong><p>Planned modules include EEG, fNIRS, speech and facial-expression features, blood samples, and related biological measures.</p></div>
+      </div>
+    </details>
+    </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="catalogue">
+      <div class="catalogue-shell">
+        <div class="section-heading">
+          <p class="eyebrow">Instrument and module catalogue</p>
+          <h2>Browse standardized scales and distinctive thematic modules.</h2>
+          <p>Standard instruments and context-specific modules are presented at the same level. This makes family economics, parental migration, bullying, AI use, and educational context visible alongside depression and anxiety scales.</p>
+        </div>
+        <p class="scope-note">This public catalogue describes questionnaire content and data structure. Item-level wording, response counts, derived-score code, and wave-specific codebooks remain part of the governed research documentation.</p>
+        
+            <section class="catalog-domain">
+              <div class="domain-heading">
+                <p class="eyebrow">Measurement domain</p>
+                <h2>Population and family context</h2>
+                <span>4 instruments or thematic modules</span>
+              </div>
+              <div class="instrument-list">
+    <details class="instrument-card" id="module-1">
+      <summary>
+        <span><small>Population and family context</small>Demographic and physical development profile</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Age, sex, ethnicity, educational stage, grade, height, weight, BMI, myopia, and pubertal-development indicators.</p></div>
+        <div><strong>Applicable population</strong><p>Primary, middle, and high school students; selected puberty items are sex-specific</p></div>
+        <div><strong>Assessment wave</strong><p>2024 survey and current data collection</p></div>
+        <div><strong>Number of items</strong><p>Multiple single-item variables</p></div>
+        <div><strong>Response format</strong><p>Categorical responses, dates, and numeric measurements</p></div>
+        <div><strong>Scoring method</strong><p>Descriptive variables; age and BMI can be derived after quality control.</p></div>
+        <div><strong>Data availability</strong><p>Available by educational stage; completeness differs across collection periods.</p></div>
+        <div><strong>Related variables</strong><p>School stage, physical activity, sleep, mental health, pain, and family context.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-2">
+      <summary>
+        <span><small>Population and family context</small>Household composition and caregiving arrangements</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Co-residence with parents, grandparents, and other relatives; sibling composition; parental marital status; and family relationship climate.</p></div>
+        <div><strong>Applicable population</strong><p>Primary, middle, and high school students</p></div>
+        <div><strong>Assessment wave</strong><p>2024 survey and current data collection</p></div>
+        <div><strong>Number of items</strong><p>Multiple household and family-relationship items</p></div>
+        <div><strong>Response format</strong><p>Multiple-response household membership and categorical family variables</p></div>
+        <div><strong>Scoring method</strong><p>Derived indicators may include two-parent co-residence, single-parent co-residence, grandparent caregiving, and sibling categories.</p></div>
+        <div><strong>Data availability</strong><p>Available in both survey sources.</p></div>
+        <div><strong>Related variables</strong><p>Parental migration, socioeconomic circumstances, parenting, bullying, resilience, and mental health.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-3">
+      <summary>
+        <span><small>Population and family context</small>Family socioeconomic circumstances</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Parental educational attainment, parental occupation, perceived family economic position, and annual per-capita disposable household income.</p></div>
+        <div><strong>Applicable population</strong><p>Primary, middle, and high school students</p></div>
+        <div><strong>Assessment wave</strong><p>2024 survey and current data collection</p></div>
+        <div><strong>Number of items</strong><p>Multiple socioeconomic indicators</p></div>
+        <div><strong>Response format</strong><p>Ordered education and income categories, occupational groups, and perceived economic ratings</p></div>
+        <div><strong>Scoring method</strong><p>Indicators can be analysed separately or combined into a prespecified family socioeconomic index.</p></div>
+        <div><strong>Data availability</strong><p>Available in current questionnaires; the exact set differs across collection periods.</p></div>
+        <div><strong>Related variables</strong><p>Residential setting, caregiving arrangement, academic performance, bullying, sleep, depression, and anxiety.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-4">
+      <summary>
+        <span><small>Population and family context</small>Parental migration and left-behind childhood experience</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Prolonged parental employment away from home, duration of parental absence, and alternative caregiving arrangements.</p></div>
+        <div><strong>Applicable population</strong><p>Children and adolescents where the module is administered</p></div>
+        <div><strong>Assessment wave</strong><p>Current questionnaire framework</p></div>
+        <div><strong>Number of items</strong><p>Branching family-migration module</p></div>
+        <div><strong>Response format</strong><p>Parent-specific absence indicators and duration categories</p></div>
+        <div><strong>Scoring method</strong><p>No parental migration, father away, mother away, both parents away, and duration-based exposure variables.</p></div>
+        <div><strong>Data availability</strong><p>Questionnaire-derived; public counts will be added after module-specific quality control.</p></div>
+        <div><strong>Related variables</strong><p>Household composition, family relationships, socioeconomic circumstances, social support, resilience, and mental health.</p></div>
+      </div>
+    </details>
+    </div>
+            </section>
+            
+            <section class="catalog-domain">
+              <div class="domain-heading">
+                <p class="eyebrow">Measurement domain</p>
+                <h2>School and peer environment</h2>
+                <span>3 instruments or thematic modules</span>
+              </div>
+              <div class="instrument-list">
+    <details class="instrument-card" id="module-5">
+      <summary>
+        <span><small>School and peer environment</small>School participation and academic context</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Educational stage, grade, boarding status, school transfer, self-reported academic performance, weekend study, extracurricular activity, and school adjustment.</p></div>
+        <div><strong>Applicable population</strong><p>Primary, middle, and high school students</p></div>
+        <div><strong>Assessment wave</strong><p>2024 survey and current data collection</p></div>
+        <div><strong>Number of items</strong><p>Multiple school-context variables</p></div>
+        <div><strong>Response format</strong><p>Categorical responses, multiple-response items, and performance bands</p></div>
+        <div><strong>Scoring method</strong><p>Variables are generally analysed separately or combined into prespecified school-context profiles.</p></div>
+        <div><strong>Data availability</strong><p>Available across survey sources with differing detail.</p></div>
+        <div><strong>Related variables</strong><p>Academic pressure, sleep, screen time, bullying, social support, depression, and anxiety.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-6">
+      <summary>
+        <span><small>School and peer environment</small>Bullying victimization and perpetration</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Frequency, type, and duration of bullying victimization and bullying perpetration during the previous school year.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students; selected items extend to older adolescents</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>Screening questions plus type- and duration-specific follow-up items</p></div>
+        <div><strong>Response format</strong><p>Frequency categories, multiple-response bullying types, and duration categories</p></div>
+        <div><strong>Scoring method</strong><p>Victimization and perpetration frequency indicators; recurrent bullying can be defined prospectively.</p></div>
+        <div><strong>Data availability</strong><p>Available in the current cleaned datasets.</p></div>
+        <div><strong>Related variables</strong><p>Peer relationships, school adjustment, depression, anxiety, self-harm, pain, sleep, and resilience.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-7">
+      <summary>
+        <span><small>School and peer environment</small>Peer relationships and social functioning</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Close friendships, peer integration, social difficulties, supportive relationships, and behavioural functioning.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>Multiple social and behavioural items</p></div>
+        <div><strong>Response format</strong><p>Categorical and Likert-type responses</p></div>
+        <div><strong>Scoring method</strong><p>Item-level indicators or instrument-specific subscales after codebook verification.</p></div>
+        <div><strong>Data availability</strong><p>Available; module coverage varies because of questionnaire branching and collection progress.</p></div>
+        <div><strong>Related variables</strong><p>Bullying, family relationships, resilience, school belonging, depression, and anxiety.</p></div>
+      </div>
+    </details>
+    </div>
+            </section>
+            
+            <section class="catalog-domain">
+              <div class="domain-heading">
+                <p class="eyebrow">Measurement domain</p>
+                <h2>Mental health and psychological resources</h2>
+                <span>7 instruments or thematic modules</span>
+              </div>
+              <div class="instrument-list">
+    <details class="instrument-card" id="module-8">
+      <summary>
+        <span><small>Mental health and psychological resources</small>Center for Epidemiologic Studies Depression Scale for Children</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Depressive affect, positive affect, somatic complaints, and interpersonal symptoms during the previous week.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>20 items</p></div>
+        <div><strong>Response format</strong><p>Four-point frequency scale</p></div>
+        <div><strong>Scoring method</strong><p>Total score 0-60 after reverse scoring the positively worded items.</p></div>
+        <div><strong>Data availability</strong><p>Available in the current questionnaire framework.</p></div>
+        <div><strong>Related variables</strong><p>PHQ-9, anxiety, sleep, bullying, pain, resilience, and family context.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-9">
+      <summary>
+        <span><small>Mental health and psychological resources</small>Patient Health Questionnaire-9</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Depressive symptoms during the previous two weeks.</p></div>
+        <div><strong>Applicable population</strong><p>Middle school students and older adolescents</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>9 items</p></div>
+        <div><strong>Response format</strong><p>0-3 frequency scale</p></div>
+        <div><strong>Scoring method</strong><p>Total score 0-27; item-level interpretation and thresholds should follow the analysis protocol.</p></div>
+        <div><strong>Data availability</strong><p>Available in the middle school questionnaire dataset.</p></div>
+        <div><strong>Related variables</strong><p>CES-DC, GAD-7, self-harm and suicide-related assessment, sleep, bullying, pain, and AI use.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-10">
+      <summary>
+        <span><small>Mental health and psychological resources</small>Generalized Anxiety Disorder-7</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Anxiety symptoms during the previous two weeks.</p></div>
+        <div><strong>Applicable population</strong><p>Middle school students and older adolescents</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>7 items</p></div>
+        <div><strong>Response format</strong><p>0-3 frequency scale</p></div>
+        <div><strong>Scoring method</strong><p>Total score 0-21 using the standard GAD-7 algorithm.</p></div>
+        <div><strong>Data availability</strong><p>Available in the middle school questionnaire dataset.</p></div>
+        <div><strong>Related variables</strong><p>PHQ-9, SCARED, sleep, bullying, pain, resilience, and digital behaviour.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-11">
+      <summary>
+        <span><small>Mental health and psychological resources</small>Screen for Child Anxiety Related Emotional Disorders</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Panic/somatic symptoms, generalized anxiety, separation anxiety, social anxiety, and school avoidance.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>41 items</p></div>
+        <div><strong>Response format</strong><p>0-2 frequency/severity scale</p></div>
+        <div><strong>Scoring method</strong><p>Total and subscale scores using the standard SCARED scoring structure.</p></div>
+        <div><strong>Data availability</strong><p>Available in the questionnaire framework; completion differs by educational stage.</p></div>
+        <div><strong>Related variables</strong><p>GAD-7, depressive symptoms, school avoidance, bullying, sleep, pain, and family context.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-12">
+      <summary>
+        <span><small>Mental health and psychological resources</small>Self-harm and suicide-related assessment</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Thoughts of self-harm or giving up, passive and active suicide-related thoughts, planning, duration, frequency, and previous attempts.</p></div>
+        <div><strong>Applicable population</strong><p>Middle school students and older adolescents where administered</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>Branching module; item count depends on responses</p></div>
+        <div><strong>Response format</strong><p>Yes/no, graded ideation categories, timing, frequency, duration, and event counts</p></div>
+        <div><strong>Scoring method</strong><p>Separate indicators for self-harm thoughts, passive death wishes, active ideation, planning/preparation, and attempts; branching rules must be retained.</p></div>
+        <div><strong>Data availability</strong><p>Available in the revised adolescent questionnaire; public outcome estimates require dedicated quality control.</p></div>
+        <div><strong>Related variables</strong><p>PHQ-9 item 9, depression, anxiety, bullying, sleep, pain, family context, and clinical assessment.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-13">
+      <summary>
+        <span><small>Mental health and psychological resources</small>Brief Resilience Scale</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Perceived ability to recover from stress and adversity.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>6 items</p></div>
+        <div><strong>Response format</strong><p>Five-point agreement scale</p></div>
+        <div><strong>Scoring method</strong><p>Mean or total score after reverse scoring negatively worded items.</p></div>
+        <div><strong>Data availability</strong><p>Available in current questionnaire datasets.</p></div>
+        <div><strong>Related variables</strong><p>Family support, bullying, academic stress, depression, anxiety, sleep, and recovery trajectories.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-14">
+      <summary>
+        <span><small>Mental health and psychological resources</small>Brief personality profile</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Extraversion, openness, agreeableness, conscientiousness, and neuroticism.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>5 broad-trait items</p></div>
+        <div><strong>Response format</strong><p>Four-point self-description scale</p></div>
+        <div><strong>Scoring method</strong><p>Trait-specific item scores; this brief profile should not be treated as a full-length personality inventory.</p></div>
+        <div><strong>Data availability</strong><p>Available in current cleaned datasets.</p></div>
+        <div><strong>Related variables</strong><p>Resilience, social functioning, bullying, academic performance, digital behaviour, and mental health.</p></div>
+      </div>
+    </details>
+    </div>
+            </section>
+            
+            <section class="catalog-domain">
+              <div class="domain-heading">
+                <p class="eyebrow">Measurement domain</p>
+                <h2>Sleep and circadian health</h2>
+                <span>3 instruments or thematic modules</span>
+              </div>
+              <div class="instrument-list">
+    <details class="instrument-card" id="module-15">
+      <summary>
+        <span><small>Sleep and circadian health</small>Pittsburgh Sleep Quality Index</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Sleep quality, latency, duration, efficiency, disturbances, medication use, and daytime dysfunction during the previous month.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students where administered</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>19 self-rated items</p></div>
+        <div><strong>Response format</strong><p>Clock times, durations, and 0-3 frequency/severity categories</p></div>
+        <div><strong>Scoring method</strong><p>Seven component scores and a global score using the standard PSQI algorithm.</p></div>
+        <div><strong>Data availability</strong><p>Available with stage-specific completion patterns.</p></div>
+        <div><strong>Related variables</strong><p>Chronotype, MCTQ, depression, anxiety, screen time, pain, and planned PSG/EEG.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-16">
+      <summary>
+        <span><small>Sleep and circadian health</small>Morningness-Eveningness Questionnaire, 5-item version</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Preferred sleep-wake timing, morning alertness, evening sleepiness, peak performance time, and self-identified chronotype.</p></div>
+        <div><strong>Applicable population</strong><p>Middle school students and older adolescents</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>5 items</p></div>
+        <div><strong>Response format</strong><p>Time bands and categorical chronotype responses</p></div>
+        <div><strong>Scoring method</strong><p>Five-item chronotype score according to the validated short-form algorithm.</p></div>
+        <div><strong>Data availability</strong><p>Included in the adolescent questionnaire framework.</p></div>
+        <div><strong>Related variables</strong><p>MCTQ, PSQI, screen time, school schedule, mood, and academic functioning.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-17">
+      <summary>
+        <span><small>Sleep and circadian health</small>Munich Chronotype Questionnaire for school schedules</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Bedtime, sleep preparation, sleep latency, wake time, rise time, alarm use, and napping on school days and free days.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students where administered</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>Timing sequence for school days and free days</p></div>
+        <div><strong>Response format</strong><p>Clock times, minutes, yes/no responses, and days/week</p></div>
+        <div><strong>Scoring method</strong><p>Sleep duration, midpoint of sleep, and social jetlag variables.</p></div>
+        <div><strong>Data availability</strong><p>Available with stage-specific completion patterns.</p></div>
+        <div><strong>Related variables</strong><p>MEQ-5, PSQI, screen time, physical activity, depression, anxiety, and actigraphy.</p></div>
+      </div>
+    </details>
+    </div>
+            </section>
+            
+            <section class="catalog-domain">
+              <div class="domain-heading">
+                <p class="eyebrow">Measurement domain</p>
+                <h2>Pain and somatic health</h2>
+                <span>2 instruments or thematic modules</span>
+              </div>
+              <div class="instrument-list">
+    <details class="instrument-card" id="module-18">
+      <summary>
+        <span><small>Pain and somatic health</small>Recurrent pain assessment</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Pain occurrence over the previous three months, duration, frequency, anatomical sites, intensity, and functional interference.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>Branching pain module</p></div>
+        <div><strong>Response format</strong><p>Yes/no, duration categories, body locations, and 0-10 intensity/interference ratings</p></div>
+        <div><strong>Scoring method</strong><p>Pain presence, number of sites, severity, chronicity, and interference indicators.</p></div>
+        <div><strong>Data availability</strong><p>Available in the current questionnaires.</p></div>
+        <div><strong>Related variables</strong><p>Sleep, depression, anxiety, bullying, physical activity, somatic symptoms, and health anxiety.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-19">
+      <summary>
+        <span><small>Pain and somatic health</small>Somatic symptoms and health anxiety</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Physical complaints, fatigue, concern about bodily symptoms, illness interpretation, and symptom-related interference.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>Multi-item symptom and health-concern modules</p></div>
+        <div><strong>Response format</strong><p>Frequency, severity, duration, and Likert-type agreement responses</p></div>
+        <div><strong>Scoring method</strong><p>Instrument-specific totals or domain scores after codebook and psychometric verification.</p></div>
+        <div><strong>Data availability</strong><p>Available; item completion varies by questionnaire branch.</p></div>
+        <div><strong>Related variables</strong><p>Pain, sleep, depression, anxiety, healthcare use, and family context.</p></div>
+      </div>
+    </details>
+    </div>
+            </section>
+            
+            <section class="catalog-domain">
+              <div class="domain-heading">
+                <p class="eyebrow">Measurement domain</p>
+                <h2>Lifestyle, digital behaviour, and AI</h2>
+                <span>3 instruments or thematic modules</span>
+              </div>
+              <div class="instrument-list">
+    <details class="instrument-card" id="module-20">
+      <summary>
+        <span><small>Lifestyle, digital behaviour, and AI</small>Physical activity and sedentary behaviour</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Moderate and vigorous activity, walking, strength exercise, outdoor time, study-related sitting, recreational screen time, and sedentary breaks.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>Activity and sedentary-behaviour module</p></div>
+        <div><strong>Response format</strong><p>Days/week, minutes/day, intensity, and participation categories</p></div>
+        <div><strong>Scoring method</strong><p>Activity volume and sedentary-time variables using a prespecified derivation protocol.</p></div>
+        <div><strong>Data availability</strong><p>Available; objective activity monitoring is planned for selected subsamples.</p></div>
+        <div><strong>Related variables</strong><p>BMI, sleep, pain, depression, anxiety, screen time, and actigraphy.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-21">
+      <summary>
+        <span><small>Lifestyle, digital behaviour, and AI</small>Internet Addiction Test and recreational screen use</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Screen exposure on school and non-school days, loss of control, preoccupation, sleep disruption, social displacement, and functional interference.</p></div>
+        <div><strong>Applicable population</strong><p>Primary and middle school students</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection</p></div>
+        <div><strong>Number of items</strong><p>20-item IAT plus screen-time variables</p></div>
+        <div><strong>Response format</strong><p>Time categories and five-point frequency ratings</p></div>
+        <div><strong>Scoring method</strong><p>IAT total score and separate screen-time indicators.</p></div>
+        <div><strong>Data availability</strong><p>Available in current questionnaire datasets.</p></div>
+        <div><strong>Related variables</strong><p>Sleep timing, academic performance, bullying, loneliness, depression, anxiety, and AI use.</p></div>
+      </div>
+    </details>
+    
+    <details class="instrument-card" id="module-22">
+      <summary>
+        <span><small>Lifestyle, digital behaviour, and AI</small>Artificial intelligence use, attitudes, and digital literacy</span>
+        <b>View details</b>
+      </summary>
+      <div class="instrument-body">
+        <div><strong>Construct measured</strong><p>Frequency and duration of AI use, access to devices, purposes of use, use for schoolwork, trust, verification practices, emotional reliance, loss of control, perceived harms, and guidance on safe use.</p></div>
+        <div><strong>Applicable population</strong><p>Middle school students and older adolescents</p></div>
+        <div><strong>Assessment wave</strong><p>Current data collection; adaptable module</p></div>
+        <div><strong>Number of items</strong><p>Detailed multi-part thematic module</p></div>
+        <div><strong>Response format</strong><p>Frequency and duration categories, multiple-response purposes, and Likert-type attitude statements</p></div>
+        <div><strong>Scoring method</strong><p>Item-level indicators and future psychometrically derived dimensions for functional use, critical literacy, reliance, and problematic use.</p></div>
+        <div><strong>Data availability</strong><p>Available in the middle school questionnaire dataset; module content may evolve with technology and social context.</p></div>
+        <div><strong>Related variables</strong><p>Academic performance, screen time, sleep, mental health, digital literacy, family guidance, and school policy.</p></div>
+      </div>
+    </details>
+    </div>
+            </section>
+            
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© 2026 National Brain Health Platform student cohort resources.</p>
+    <p class="small">Collaboration enquiries: <a href="mailto:chinabhp@126.com">chinabhp@126.com</a></p>
+  </footer>
+</body>
+</html>

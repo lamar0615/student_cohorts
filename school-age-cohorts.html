@@ -48,6 +48,7 @@
     .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--blue),#6ea8fe); border-radius:20px; }
     .bar-row b { text-align:right; font-variant-numeric:tabular-nums; }
     .bar-row em { text-align:right; color:var(--muted); font-style:normal; font-size:12px; }
+    .availability { margin:0 0 10px; color:var(--muted); font-size:12px; }
     .details { margin-top:16px; border:1px solid var(--line); border-radius:12px; padding:15px 18px; background:#fbfcff; }
     .details summary { cursor:pointer; font-weight:800; }
     .flow { display:grid; grid-template-columns:1fr 34px 1fr 34px 1fr 34px 1fr; align-items:stretch; gap:10px; }
@@ -211,39 +212,38 @@
           <div class="rates"><div><strong>41,142</strong><span>Survey records</span></div></div>
         </div>
         <div class="viz-grid">
-          <article><h3>Sex</h3><div class='bar-row'><span>Boy</span><div class='bar'><i style='width:55.7%'></i></div><b>22,926</b><em>55.7%</em></div>
+          <article><h3>Sex</h3><p class='availability'>Available responses: 41,142 of 41,142 (100.0%); missing: 0. Percentages use available responses.</p><div class='bar-row'><span>Boy</span><div class='bar'><i style='width:55.7%'></i></div><b>22,926</b><em>55.7%</em></div>
 <div class='bar-row'><span>Girl</span><div class='bar'><i style='width:44.3%'></i></div><b>18,216</b><em>44.3%</em></div></article>
-          <article><h3>Residential setting</h3><div class='bar-row'><span>Township</span><div class='bar'><i style='width:44.4%'></i></div><b>18,264</b><em>44.4%</em></div>
+          <article><h3>Residential setting</h3><p class='availability'>Available responses: 41,142 of 41,142 (100.0%); missing: 0. Percentages use available responses.</p><div class='bar-row'><span>Township</span><div class='bar'><i style='width:44.4%'></i></div><b>18,264</b><em>44.4%</em></div>
 <div class='bar-row'><span>Rural</span><div class='bar'><i style='width:30.5%'></i></div><b>12,555</b><em>30.5%</em></div>
 <div class='bar-row'><span>Urban / city</span><div class='bar'><i style='width:25.1%'></i></div><b>10,323</b><em>25.1%</em></div></article>
-          <article><h3>Household composition</h3><div class='bar-row'><span>Maternal co-residence only</span><div class='bar'><i style='width:33.8%'></i></div><b>13,911</b><em>33.8%</em></div>
+          <article><h3>Household composition</h3><p class='availability'>Available responses: 41,142 of 41,142 (100.0%); missing: 0. Percentages use available responses.</p><div class='bar-row'><span>Maternal co-residence only</span><div class='bar'><i style='width:33.8%'></i></div><b>13,911</b><em>33.8%</em></div>
 <div class='bar-row'><span>Two-parent co-residence</span><div class='bar'><i style='width:25.5%'></i></div><b>10,471</b><em>25.5%</em></div>
 <div class='bar-row'><span>Grandparent or relative co-residence</span><div class='bar'><i style='width:18.2%'></i></div><b>7,506</b><em>18.2%</em></div>
 <div class='bar-row'><span>Two-parent plus grandparent co-residence</span><div class='bar'><i style='width:15.0%'></i></div><b>6,156</b><em>15.0%</em></div>
 <div class='bar-row'><span>Paternal co-residence only</span><div class='bar'><i style='width:6.2%'></i></div><b>2,536</b><em>6.2%</em></div>
 <div class='bar-row'><span>Other arrangement</span><div class='bar'><i style='width:1.4%'></i></div><b>562</b><em>1.4%</em></div></article>
-          <article><h3>Boarding status</h3><div class='bar-row'><span>Yes</span><div class='bar'><i style='width:66.2%'></i></div><b>27,241</b><em>66.2%</em></div>
+          <article><h3>Boarding status</h3><p class='availability'>Available responses: 41,142 of 41,142 (100.0%); missing: 0. Percentages use available responses.</p><div class='bar-row'><span>Yes</span><div class='bar'><i style='width:66.2%'></i></div><b>27,241</b><em>66.2%</em></div>
 <div class='bar-row'><span>No</span><div class='bar'><i style='width:33.8%'></i></div><b>13,901</b><em>33.8%</em></div></article>
-          <article><h3>Self-reported academic performance</h3><div class='bar-row'><span>Average</span><div class='bar'><i style='width:42.5%'></i></div><b>17,467</b><em>42.5%</em></div>
+          <article><h3>Self-reported academic performance</h3><p class='availability'>Available responses: 41,142 of 41,142 (100.0%); missing: 0. Percentages use available responses.</p><div class='bar-row'><span>Average</span><div class='bar'><i style='width:42.5%'></i></div><b>17,467</b><em>42.5%</em></div>
 <div class='bar-row'><span>Good</span><div class='bar'><i style='width:27.4%'></i></div><b>11,286</b><em>27.4%</em></div>
 <div class='bar-row'><span>Below average</span><div class='bar'><i style='width:16.8%'></i></div><b>6,924</b><em>16.8%</em></div>
 <div class='bar-row'><span>Excellent</span><div class='bar'><i style='width:8.3%'></i></div><b>3,400</b><em>8.3%</em></div>
 <div class='bar-row'><span>Unknown</span><div class='bar'><i style='width:5.0%'></i></div><b>2,065</b><em>5.0%</em></div></article>
-          <article><h3>Sibling composition</h3><div class='bar-row'><span>One sibling</span><div class='bar'><i style='width:62.2%'></i></div><b>25,596</b><em>62.2%</em></div>
-<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:27.1%'></i></div><b>11,143</b><em>27.1%</em></div>
-<div class='bar-row'><span>Two to five siblings</span><div class='bar'><i style='width:10.6%'></i></div><b>4,347</b><em>10.6%</em></div>
-<div class='bar-row'><span>More than five siblings</span><div class='bar'><i style='width:0.1%'></i></div><b>56</b><em>0.1%</em></div></article>
+          <article><h3>Sibling composition</h3><p class='availability'>Available responses: 29,999 of 41,142 (72.9%); missing: 11,143. Percentages use available responses.</p><div class='bar-row'><span>One sibling</span><div class='bar'><i style='width:85.3%'></i></div><b>25,596</b><em>85.3%</em></div>
+<div class='bar-row'><span>Two to five siblings</span><div class='bar'><i style='width:14.5%'></i></div><b>4,347</b><em>14.5%</em></div>
+<div class='bar-row'><span>More than five siblings</span><div class='bar'><i style='width:0.2%'></i></div><b>56</b><em>0.2%</em></div></article>
         </div>
         <details class="details">
           <summary>Family socioeconomic measures</summary>
           <div class="viz-grid small">
-            <article><h3>Paternal educational attainment</h3><div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:53.3%'></i></div><b>21,940</b><em>53.3%</em></div>
+            <article><h3>Paternal educational attainment</h3><p class='availability'>Available responses: 41,142 of 41,142 (100.0%); missing: 0. Percentages use available responses.</p><div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:53.3%'></i></div><b>21,940</b><em>53.3%</em></div>
 <div class='bar-row'><span>High school / vocational</span><div class='bar'><i style='width:25.0%'></i></div><b>10,299</b><em>25.0%</em></div>
 <div class='bar-row'><span>Primary school or below</span><div class='bar'><i style='width:12.4%'></i></div><b>5,092</b><em>12.4%</em></div>
 <div class='bar-row'><span>Junior college</span><div class='bar'><i style='width:4.6%'></i></div><b>1,892</b><em>4.6%</em></div>
 <div class='bar-row'><span>Bachelor&#x27;s degree</span><div class='bar'><i style='width:4.2%'></i></div><b>1,711</b><em>4.2%</em></div>
 <div class='bar-row'><span>Graduate degree or above</span><div class='bar'><i style='width:0.5%'></i></div><b>208</b><em>0.5%</em></div></article>
-            <article><h3>Maternal educational attainment</h3><div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:50.6%'></i></div><b>20,825</b><em>50.6%</em></div>
+            <article><h3>Maternal educational attainment</h3><p class='availability'>Available responses: 41,142 of 41,142 (100.0%); missing: 0. Percentages use available responses.</p><div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:50.6%'></i></div><b>20,825</b><em>50.6%</em></div>
 <div class='bar-row'><span>Primary school or below</span><div class='bar'><i style='width:22.7%'></i></div><b>9,340</b><em>22.7%</em></div>
 <div class='bar-row'><span>High school / vocational</span><div class='bar'><i style='width:19.6%'></i></div><b>8,071</b><em>19.6%</em></div>
 <div class='bar-row'><span>Junior college</span><div class='bar'><i style='width:3.6%'></i></div><b>1,473</b><em>3.6%</em></div>
@@ -258,69 +258,59 @@
           <div>
             <p class="eyebrow">Current collection</p>
             <h2>Expanded primary and secondary school assessment</h2>
-            <p>The current cleaned datasets contribute 10,912 survey records. The overview combines the two age-appropriate questionnaire sources for a programme-level description while retaining source identifiers in the research data.</p>
+            <p>The current cleaned datasets contribute 10,912 survey records. The overview combines the two age-appropriate questionnaire sources for a programme-level description while retaining source identifiers in the research data. Each chart reports the available response count and calculates percentages among non-missing responses.</p>
           </div>
           <div class="rates"><div><strong>10,912</strong><span>Survey records</span></div></div>
         </div>
         <div class="viz-grid">
-          <article><h3>Sex</h3><div class='bar-row'><span>Boy</span><div class='bar'><i style='width:46.5%'></i></div><b>5,070</b><em>46.5%</em></div>
-<div class='bar-row'><span>Girl</span><div class='bar'><i style='width:41.4%'></i></div><b>4,514</b><em>41.4%</em></div>
-<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:12.2%'></i></div><b>1,328</b><em>12.2%</em></div></article>
-          <article><h3>Residential setting</h3><div class='bar-row'><span>Urban / city</span><div class='bar'><i style='width:56.8%'></i></div><b>6,197</b><em>56.8%</em></div>
-<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:19.5%'></i></div><b>2,132</b><em>19.5%</em></div>
-<div class='bar-row'><span>Town / county township</span><div class='bar'><i style='width:15.3%'></i></div><b>1,665</b><em>15.3%</em></div>
-<div class='bar-row'><span>Rural</span><div class='bar'><i style='width:8.4%'></i></div><b>918</b><em>8.4%</em></div></article>
-          <article><h3>Household composition</h3><div class='bar-row'><span>Two-parent co-residence</span><div class='bar'><i style='width:32.9%'></i></div><b>3,594</b><em>32.9%</em></div>
-<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:17.7%'></i></div><b>1,930</b><em>17.7%</em></div>
-<div class='bar-row'><span>Maternal co-residence only</span><div class='bar'><i style='width:16.7%'></i></div><b>1,820</b><em>16.7%</em></div>
-<div class='bar-row'><span>Two-parent plus grandparent co-residence</span><div class='bar'><i style='width:16.0%'></i></div><b>1,741</b><em>16.0%</em></div>
-<div class='bar-row'><span>Grandparent or relative co-residence</span><div class='bar'><i style='width:9.3%'></i></div><b>1,018</b><em>9.3%</em></div>
-<div class='bar-row'><span>Paternal co-residence only</span><div class='bar'><i style='width:6.9%'></i></div><b>749</b><em>6.9%</em></div>
-<div class='bar-row'><span>Other arrangement</span><div class='bar'><i style='width:0.5%'></i></div><b>60</b><em>0.5%</em></div></article>
-          <article><h3>Boarding status</h3><div class='bar-row'><span>No</span><div class='bar'><i style='width:56.5%'></i></div><b>6,164</b><em>56.5%</em></div>
-<div class='bar-row'><span>Yes</span><div class='bar'><i style='width:21.8%'></i></div><b>2,381</b><em>21.8%</em></div>
-<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:21.7%'></i></div><b>2,367</b><em>21.7%</em></div></article>
-          <article><h3>Bullying exposure</h3><div class='bar-row'><span>No bullying reported</span><div class='bar'><i style='width:83.3%'></i></div><b>9,088</b><em>83.3%</em></div>
+          <article><h3>Sex</h3><p class='availability'>Available responses: 9,584 of 10,912 (87.8%); missing: 1,328. Percentages use available responses.</p><div class='bar-row'><span>Boy</span><div class='bar'><i style='width:52.9%'></i></div><b>5,070</b><em>52.9%</em></div>
+<div class='bar-row'><span>Girl</span><div class='bar'><i style='width:47.1%'></i></div><b>4,514</b><em>47.1%</em></div></article>
+          <article><h3>Residential setting</h3><p class='availability'>Available responses: 8,780 of 10,912 (80.5%); missing: 2,132. Percentages use available responses.</p><div class='bar-row'><span>Urban / city</span><div class='bar'><i style='width:70.6%'></i></div><b>6,197</b><em>70.6%</em></div>
+<div class='bar-row'><span>Town / county township</span><div class='bar'><i style='width:19.0%'></i></div><b>1,665</b><em>19.0%</em></div>
+<div class='bar-row'><span>Rural</span><div class='bar'><i style='width:10.5%'></i></div><b>918</b><em>10.5%</em></div></article>
+          <article><h3>Household composition</h3><p class='availability'>Available responses: 8,982 of 10,912 (82.3%); missing: 1,930. Percentages use available responses.</p><div class='bar-row'><span>Two-parent co-residence</span><div class='bar'><i style='width:40.0%'></i></div><b>3,594</b><em>40.0%</em></div>
+<div class='bar-row'><span>Maternal co-residence only</span><div class='bar'><i style='width:20.3%'></i></div><b>1,820</b><em>20.3%</em></div>
+<div class='bar-row'><span>Two-parent plus grandparent co-residence</span><div class='bar'><i style='width:19.4%'></i></div><b>1,741</b><em>19.4%</em></div>
+<div class='bar-row'><span>Grandparent or relative co-residence</span><div class='bar'><i style='width:11.3%'></i></div><b>1,018</b><em>11.3%</em></div>
+<div class='bar-row'><span>Paternal co-residence only</span><div class='bar'><i style='width:8.3%'></i></div><b>749</b><em>8.3%</em></div>
+<div class='bar-row'><span>Other arrangement</span><div class='bar'><i style='width:0.7%'></i></div><b>60</b><em>0.7%</em></div></article>
+          <article><h3>Boarding status</h3><p class='availability'>Available responses: 8,545 of 10,912 (78.3%); missing: 2,367. Percentages use available responses.</p><div class='bar-row'><span>No</span><div class='bar'><i style='width:72.1%'></i></div><b>6,164</b><em>72.1%</em></div>
+<div class='bar-row'><span>Yes</span><div class='bar'><i style='width:27.9%'></i></div><b>2,381</b><em>27.9%</em></div></article>
+          <article><h3>Bullying exposure</h3><p class='availability'>Available responses: 10,897 of 10,912 (99.9%); missing: 15. Percentages use available responses.</p><div class='bar-row'><span>No bullying reported</span><div class='bar'><i style='width:83.4%'></i></div><b>9,088</b><em>83.4%</em></div>
 <div class='bar-row'><span>Once or twice</span><div class='bar'><i style='width:11.7%'></i></div><b>1,276</b><em>11.7%</em></div>
 <div class='bar-row'><span>Weekly or more</span><div class='bar'><i style='width:2.7%'></i></div><b>296</b><em>2.7%</em></div>
-<div class='bar-row'><span>Monthly</span><div class='bar'><i style='width:2.2%'></i></div><b>237</b><em>2.2%</em></div>
-<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:0.1%'></i></div><b>15</b><em>0.1%</em></div></article>
-          <article><h3>Self-reported academic performance</h3><div class='bar-row'><span>Average</span><div class='bar'><i style='width:26.7%'></i></div><b>2,915</b><em>26.7%</em></div>
-<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:21.4%'></i></div><b>2,335</b><em>21.4%</em></div>
-<div class='bar-row'><span>Below average</span><div class='bar'><i style='width:21.3%'></i></div><b>2,324</b><em>21.3%</em></div>
-<div class='bar-row'><span>Good</span><div class='bar'><i style='width:15.6%'></i></div><b>1,706</b><em>15.6%</em></div>
-<div class='bar-row'><span>Excellent</span><div class='bar'><i style='width:9.9%'></i></div><b>1,081</b><em>9.9%</em></div>
-<div class='bar-row'><span>Unknown</span><div class='bar'><i style='width:5.0%'></i></div><b>551</b><em>5.0%</em></div></article>
+<div class='bar-row'><span>Monthly</span><div class='bar'><i style='width:2.2%'></i></div><b>237</b><em>2.2%</em></div></article>
+          <article><h3>Self-reported academic performance</h3><p class='availability'>Available responses: 8,577 of 10,912 (78.6%); missing: 2,335. Percentages use available responses.</p><div class='bar-row'><span>Average</span><div class='bar'><i style='width:34.0%'></i></div><b>2,915</b><em>34.0%</em></div>
+<div class='bar-row'><span>Below average</span><div class='bar'><i style='width:27.1%'></i></div><b>2,324</b><em>27.1%</em></div>
+<div class='bar-row'><span>Good</span><div class='bar'><i style='width:19.9%'></i></div><b>1,706</b><em>19.9%</em></div>
+<div class='bar-row'><span>Excellent</span><div class='bar'><i style='width:12.6%'></i></div><b>1,081</b><em>12.6%</em></div>
+<div class='bar-row'><span>Unknown</span><div class='bar'><i style='width:6.4%'></i></div><b>551</b><em>6.4%</em></div></article>
         </div>
         <details class="details">
           <summary>Family and socioeconomic measures</summary>
           <div class="viz-grid small">
-            <article><h3>Paternal educational attainment</h3><div class='bar-row'><span>Missing</span><div class='bar'><i style='width:22.1%'></i></div><b>2,415</b><em>22.1%</em></div>
-<div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:21.7%'></i></div><b>2,364</b><em>21.7%</em></div>
-<div class='bar-row'><span>Bachelor&#x27;s degree</span><div class='bar'><i style='width:18.4%'></i></div><b>2,013</b><em>18.4%</em></div>
-<div class='bar-row'><span>High school / vocational</span><div class='bar'><i style='width:17.2%'></i></div><b>1,875</b><em>17.2%</em></div>
-<div class='bar-row'><span>Junior college</span><div class='bar'><i style='width:8.1%'></i></div><b>879</b><em>8.1%</em></div>
-<div class='bar-row'><span>Graduate degree or above</span><div class='bar'><i style='width:7.6%'></i></div><b>827</b><em>7.6%</em></div>
-<div class='bar-row'><span>Primary school or below</span><div class='bar'><i style='width:4.9%'></i></div><b>539</b><em>4.9%</em></div></article>
-            <article><h3>Maternal educational attainment</h3><div class='bar-row'><span>Missing</span><div class='bar'><i style='width:22.2%'></i></div><b>2,420</b><em>22.2%</em></div>
-<div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:22.0%'></i></div><b>2,398</b><em>22.0%</em></div>
-<div class='bar-row'><span>Bachelor&#x27;s degree</span><div class='bar'><i style='width:17.5%'></i></div><b>1,912</b><em>17.5%</em></div>
-<div class='bar-row'><span>High school / vocational</span><div class='bar'><i style='width:16.3%'></i></div><b>1,774</b><em>16.3%</em></div>
-<div class='bar-row'><span>Junior college</span><div class='bar'><i style='width:8.0%'></i></div><b>869</b><em>8.0%</em></div>
-<div class='bar-row'><span>Primary school or below</span><div class='bar'><i style='width:7.5%'></i></div><b>815</b><em>7.5%</em></div>
-<div class='bar-row'><span>Graduate degree or above</span><div class='bar'><i style='width:6.6%'></i></div><b>724</b><em>6.6%</em></div></article>
-            <article><h3>Sibling composition</h3><div class='bar-row'><span>One sibling</span><div class='bar'><i style='width:40.3%'></i></div><b>4,395</b><em>40.3%</em></div>
-<div class='bar-row'><span>Only child</span><div class='bar'><i style='width:29.8%'></i></div><b>3,255</b><em>29.8%</em></div>
-<div class='bar-row'><span>Missing</span><div class='bar'><i style='width:18.2%'></i></div><b>1,984</b><em>18.2%</em></div>
-<div class='bar-row'><span>Two to five siblings</span><div class='bar'><i style='width:8.4%'></i></div><b>921</b><em>8.4%</em></div>
-<div class='bar-row'><span>Has siblings</span><div class='bar'><i style='width:3.3%'></i></div><b>357</b><em>3.3%</em></div></article>
-            <article><h3>Per-capita household income category</h3><div class='bar-row'><span>Missing</span><div class='bar'><i style='width:28.8%'></i></div><b>3,144</b><em>28.8%</em></div>
-<div class='bar-row'><span>8,000-16,000 RMB/year</span><div class='bar'><i style='width:16.5%'></i></div><b>1,805</b><em>16.5%</em></div>
-<div class='bar-row'><span>16,000-26,000 RMB/year</span><div class='bar'><i style='width:13.3%'></i></div><b>1,446</b><em>13.3%</em></div>
-<div class='bar-row'><span>26,000-41,000 RMB/year</span><div class='bar'><i style='width:10.6%'></i></div><b>1,161</b><em>10.6%</em></div>
-<div class='bar-row'><span>≤8,000 RMB/year</span><div class='bar'><i style='width:10.5%'></i></div><b>1,145</b><em>10.5%</em></div>
-<div class='bar-row'><span>41,000-80,000 RMB/year</span><div class='bar'><i style='width:10.4%'></i></div><b>1,137</b><em>10.4%</em></div>
-<div class='bar-row'><span>&gt;80,000 RMB/year</span><div class='bar'><i style='width:9.8%'></i></div><b>1,074</b><em>9.8%</em></div></article>
+            <article><h3>Paternal educational attainment</h3><p class='availability'>Available responses: 8,497 of 10,912 (77.9%); missing: 2,415. Percentages use available responses.</p><div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:27.8%'></i></div><b>2,364</b><em>27.8%</em></div>
+<div class='bar-row'><span>Bachelor&#x27;s degree</span><div class='bar'><i style='width:23.7%'></i></div><b>2,013</b><em>23.7%</em></div>
+<div class='bar-row'><span>High school / vocational</span><div class='bar'><i style='width:22.1%'></i></div><b>1,875</b><em>22.1%</em></div>
+<div class='bar-row'><span>Junior college</span><div class='bar'><i style='width:10.3%'></i></div><b>879</b><em>10.3%</em></div>
+<div class='bar-row'><span>Graduate degree or above</span><div class='bar'><i style='width:9.7%'></i></div><b>827</b><em>9.7%</em></div>
+<div class='bar-row'><span>Primary school or below</span><div class='bar'><i style='width:6.3%'></i></div><b>539</b><em>6.3%</em></div></article>
+            <article><h3>Maternal educational attainment</h3><p class='availability'>Available responses: 8,492 of 10,912 (77.8%); missing: 2,420. Percentages use available responses.</p><div class='bar-row'><span>Middle school</span><div class='bar'><i style='width:28.2%'></i></div><b>2,398</b><em>28.2%</em></div>
+<div class='bar-row'><span>Bachelor&#x27;s degree</span><div class='bar'><i style='width:22.5%'></i></div><b>1,912</b><em>22.5%</em></div>
+<div class='bar-row'><span>High school / vocational</span><div class='bar'><i style='width:20.9%'></i></div><b>1,774</b><em>20.9%</em></div>
+<div class='bar-row'><span>Junior college</span><div class='bar'><i style='width:10.2%'></i></div><b>869</b><em>10.2%</em></div>
+<div class='bar-row'><span>Primary school or below</span><div class='bar'><i style='width:9.6%'></i></div><b>815</b><em>9.6%</em></div>
+<div class='bar-row'><span>Graduate degree or above</span><div class='bar'><i style='width:8.5%'></i></div><b>724</b><em>8.5%</em></div></article>
+            <article><h3>Sibling composition</h3><p class='availability'>Available responses: 8,928 of 10,912 (81.8%); missing: 1,984. Percentages use available responses.</p><div class='bar-row'><span>One sibling</span><div class='bar'><i style='width:49.2%'></i></div><b>4,395</b><em>49.2%</em></div>
+<div class='bar-row'><span>Only child</span><div class='bar'><i style='width:36.5%'></i></div><b>3,255</b><em>36.5%</em></div>
+<div class='bar-row'><span>Two to five siblings</span><div class='bar'><i style='width:10.3%'></i></div><b>921</b><em>10.3%</em></div>
+<div class='bar-row'><span>Has siblings</span><div class='bar'><i style='width:4.0%'></i></div><b>357</b><em>4.0%</em></div></article>
+            <article><h3>Per-capita household income category</h3><p class='availability'>Available responses: 7,768 of 10,912 (71.2%); missing: 3,144. Percentages use available responses.</p><div class='bar-row'><span>8,000-16,000 RMB/year</span><div class='bar'><i style='width:23.2%'></i></div><b>1,805</b><em>23.2%</em></div>
+<div class='bar-row'><span>16,000-26,000 RMB/year</span><div class='bar'><i style='width:18.6%'></i></div><b>1,446</b><em>18.6%</em></div>
+<div class='bar-row'><span>26,000-41,000 RMB/year</span><div class='bar'><i style='width:14.9%'></i></div><b>1,161</b><em>14.9%</em></div>
+<div class='bar-row'><span>≤8,000 RMB/year</span><div class='bar'><i style='width:14.7%'></i></div><b>1,145</b><em>14.7%</em></div>
+<div class='bar-row'><span>41,000-80,000 RMB/year</span><div class='bar'><i style='width:14.6%'></i></div><b>1,137</b><em>14.6%</em></div>
+<div class='bar-row'><span>&gt;80,000 RMB/year</span><div class='bar'><i style='width:13.8%'></i></div><b>1,074</b><em>13.8%</em></div></article>
           </div>
         </details>
       </section>
